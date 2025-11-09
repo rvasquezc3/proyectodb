@@ -6,14 +6,10 @@ import { HttpClientModule } from '@angular/common/http';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
-import { LoginComponent } from './component/login/login.component';
-import { MenuprincipalComponent } from './component/menuprincipal/menuprincipal.component';
 
 @NgModule({
   declarations: [
     AppComponent,
-    LoginComponent,
-    MenuprincipalComponent
   ],
   imports: [
     BrowserModule,
